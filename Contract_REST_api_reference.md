@@ -146,6 +146,7 @@ instrument_id：合约代码
 4.  获取BitGet合约指数信息
  
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd 
