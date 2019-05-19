@@ -48,6 +48,7 @@ timestamp:系统时间戳
 2.  获取BitGet合约深度信息
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd
@@ -103,6 +104,7 @@ bids :买方深度
 3.  获取BitGet合约交易记录信息
   
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd
@@ -144,6 +146,7 @@ instrument_id：合约代码
 4.  获取BitGet合约指数信息
  
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd 
@@ -177,6 +180,7 @@ instrument_id：合约代码
 7.  获取BitGet合约K线信息
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd 
@@ -232,6 +236,7 @@ currency_volume:交易量（按币折算）
 8.  获取当前可用合约总持仓量
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd  
@@ -263,6 +268,7 @@ instrument_id:合约代码
 9.  获取合约最高限价和最低限价
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd  
@@ -297,8 +303,8 @@ lowest：最低卖价
 
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
 symbol | String |是|btcusd  
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/instruments/symbol/mark_price
@@ -332,6 +338,7 @@ mark_price：标记价格
 1. 获取BitGet合约账户信息(全仓)
     
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 
@@ -391,6 +398,7 @@ margin_mode:仓位模式
 2. 获取用户持仓获取BitGet合约账户信息 （全仓）
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
 ---|---|---|---
 symbol | String |是|btcusd  
@@ -453,8 +461,8 @@ margin:
 
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
 instrument_id | String |是|btcusd 
 client_oid | String |是|客户端请求标识  
 size | String |是|下单数量  
@@ -491,8 +499,7 @@ order_id:订单号
 5. 批量下单
 
 请求参数：
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 instrument_id | String |是|btcusd 
 client_oid | String |是|客户端请求标识  
 size | String |是|下单数量  
@@ -534,8 +541,7 @@ order_id：成交订单Id
 
 
 请求参数：
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd  
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/cancel_order/btcusd/502285028512759813?sign=9c6b152f61da109bbc41e128180e46f8&req_time=1558146612156&accesskey=ak899e552618ef4500
@@ -565,8 +571,7 @@ instrument_id：合约账户
 
 
 请求参数：
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd  
 orderId | String |是|513468410013679613  
 
@@ -609,8 +614,8 @@ type：1:开多 2:开空 3:平多 4:平空
 
 
 请求参数：
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+
+参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd  
 status | String |是|-1:已撤单，0:未成交，1:部分成交，2：完全成交， 3:未成交或部分成交，4：已撤单或完全成交
 from | String |是|from 和to主要是组成查第几页的数据
