@@ -5,10 +5,10 @@
 ```
 
 1.  获取BigGet合约行情
+
     请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd
 
     请求：Get http://internal-capi.bitget.com/api/swap/v1/instruments/symbol/ticker
@@ -49,8 +49,7 @@ timestamp:系统时间戳
 
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd
 size | int |是|20
 
@@ -105,8 +104,7 @@ bids :买方深度
   
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd
 limit | int |是|20
 
@@ -147,8 +145,7 @@ instrument_id：合约代码
  
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd 
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/instruments/symbol/index
@@ -181,8 +178,7 @@ instrument_id：合约代码
 
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd 
 start | String |是|开始时间 
 end | String |是|结束时间 
@@ -237,8 +233,7 @@ currency_volume:交易量（按币折算）
 
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd  
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/instruments/btcusd/open_interest
@@ -269,8 +264,7 @@ instrument_id:合约代码
 
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd  
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/instruments/btcusd/price_limit
@@ -339,8 +333,7 @@ mark_price：标记价格
     
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述 
 
 请求：Get http://internal-capi.bitget.com/api/swap/v1/accounts?accesskey=ak3565fe42ed3d4d03&method=accounts&req_time=1558098686700&sign=83cb5eb84a7b6e3890abf77c8fa8c519
     
@@ -399,8 +392,7 @@ margin_mode:仓位模式
 
 请求参数：
 
-参数名	 | 参数类型	| 必填		|描述	
----|---|---|---
+参数名	 | 参数类型	| 必填		|描述	 
 symbol | String |是|btcusd  
 
 请求：http://internal-capi.bitget.com/api/swap/v1/btcusd/position?accesskey=ak3565fe42ed3d4d03&method=position&req_time=1558099045557&sign=8b5d51f0f2d23f61709ed4be620a9789
@@ -571,6 +563,7 @@ instrument_id：合约账户
 
 
 请求参数：
+
 参数名	 | 参数类型	| 必填		|描述 
 symbol | String |是|btcusd  
 orderId | String |是|513468410013679613  
